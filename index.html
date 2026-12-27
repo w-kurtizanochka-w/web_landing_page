@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="header-content animate__animated animate__slideInLeft">
+        <div class="logo">
+          <img src="img/logo.png">
+        </div>
+        <h1>Мы Вам поможем, даже если Вы этого не хотите! </h1>
+        <p class="header-subtitle">
+          Наша компания сама создаст для Вас дизайн, нарисует картинки и напишет код. Вам останется только оплатить счета! &#128512;
+        </p>
+        <a href="#callback" class="btn btn-primary"><strong>Готов заказать...</strong></a>
+      </div>
+
+      <div class="header-image">
+        <img src="img/header-img.png" class="animate__animated animate__rotateIn">  
+      </div>
+    </div>
+  </header>
+
+  <section class="features">
+    <div class="container features-container">
+      <h1 class="section-title"> Что Вам необходимо?
+        <img src="img/f6.png" class="title-icon"> </h1>
+      
+      <div class="features-list">
+        <div class="feature-item">
+          <img src="img/f3.png" class="feature-icon">
+          <h2>Что-то важное!</h2>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+        </div>
+
+        <div class="feature-item">
+          <img src="img/f4.png" class="feature-icon"> 
+          <h2>А может быть это?</h2>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+        </div>
+
+        <div class="feature-item">
+          <img src="img/f5.png" class="feature-icon">
+          <h2>Возможно, и это тоже!!!</h2>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="callback" class="callback">
+    <div class="container callback-container">
+      <h1 class="section-title">Форма заказа обратного звонка</h1>
+
+      <form class="callback-form" action="#" method="POST">
+        <input type="text" id="fullname" name="fullname" required minlength="2" maxlength="50" autocomplete="name" placeholder="Ваше Имя и Фамилию (от 2 до 50 символов)">
+        <input type="email" id="email" name="email" required  autocomplete="email" placeholder="E-mail (name@example.ru)">
+        <input type="tel" id="phone" name="phone" required pattern="\+79[0-9]{9}" placeholder="Телефон (+79... и ещё 9 цифр без пробелов)">
+        <textarea id="comment" name="comment" 
+        rows="3" maxlength="200" placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос? (Максимум 200 символов)"></textarea>
+        <button type="submit" class="btn btn-primary btn-block"><strong>Спасите мой бизнес!</strong></button>
+      </form>
+    </div>
+  </section>
+
+  <section id="callback" class="callback1">
+    <div class="container callback-container">
+      <p> Боитесь мошенников? Приходите к нам в офис! </p>
+      <h1 class="section-title" id="formTitle"> Форма записи </h1>
+      
+      <form class="callback-form" id="recordForm" action="#" method="POST" novalidate>
+        <div>
+            <input type="text" id="name" name="name" aria-describedby="nameError" placeholder="Имя">
+            <small class="error" id="nameError"></small>
+        </div>
+        <div>
+            <input type="date" id="date" name="date" aria-describedby="dateError">
+            <small class="error" id="dateError"></small>
+        </div>
+        <div>
+            <input type="time" id="time" name="time" aria-describedby="timeError">
+            <small class="error" id="timeError"></small>
+        </div>
+        <p id="formMessage" role="status" aria-live="polite"></p>
+        <button type="submit" id="submitBtn" class="btn btn-primary btn-block"> <strong> Бу, испугался? </strong></button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© Все на этом сайте защищено</p>
+      <p>БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+    </div>
+  </footer>
+
+</body>
+</html>
