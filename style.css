@@ -305,7 +305,7 @@ input[aria-invalid="true"] { border-color: #c62828; background: #fffafa; }
   }
 }
 
-@media (min-width: 768px) and (max-width: 991px) {
+@media (max-width: 991px) {
   .container {
     width: 96%;
   }
