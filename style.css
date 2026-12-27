@@ -310,7 +310,6 @@ input[aria-invalid="true"] { border-color: #c62828; background: #fffafa; }
     width: 96%;
   }
 
-  /* Преобразуем шапку в одну колонку */
   .header {
     padding: 50px 0;
   }
